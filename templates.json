@@ -41,6 +41,7 @@
       "description": "五层 3D 工程（three.js 渲染 + 固定步长内核），含路径波次、金币经济、三种防御塔与胜负结算。",
       "author": "QuickGameStudio",
       "license": "MIT",
+      "preview": "previews/tower-defense.png",
       "source": {
         "type": "zip",
         "url": "templates/tower-defense.zip",
@@ -64,6 +65,7 @@
       "description": "五层 2D 工程。含 14 格背包与 3 装备槽、派生属性、5 条任务、统一奖励入口、FairyGUI 界面包（ui/ 管线）。",
       "author": "QuickGameStudio",
       "license": "MIT",
+      "preview": "previews/xiuxian-path.png",
       "source": {
         "type": "zip",
         "url": "templates/xiuxian-path.zip",
@@ -88,6 +90,7 @@
       "description": "五层 3D 经营工程（three.js 固定 45° 斜俯视）：12×12 可建小岛、建筑升级与租金、游客与收入循环、星级解锁、里程碑与服务端存档，附 Blender 建模脚本。",
       "author": "QuickGameStudio",
       "license": "MIT",
+      "preview": "previews/island-tycoon.png",
       "source": {
         "type": "zip",
         "url": "templates/island-tycoon.zip",
@@ -112,6 +115,7 @@
       "description": "五层 3D 经营工程（three.js 固定 45° 斜俯视）：火星殖民地经营框架，含居住舱 / 补给站 / 精炼厂 / 温室、游客与收入循环、服务端存档，附 Blender 建模脚本。",
       "author": "QuickGameStudio",
       "license": "MIT",
+      "preview": "previews/mars-colony.png",
       "source": {
         "type": "zip",
         "url": "templates/mars-colony.zip",
@@ -135,6 +139,7 @@
       "description": "五层 3D 动作工程（three.js + 固定步长内核）：45° 视角 Boss 战，自动普攻、三个主动技能、闪避走位与 AI 冲撞，含调参 JSON 与 Blender 模型脚本。",
       "author": "QuickGameStudio",
       "license": "MIT",
+      "preview": "previews/xiuxian-dungeon.png",
       "source": {
         "type": "zip",
         "url": "templates/xiuxian-dungeon.zip",
@@ -159,6 +164,7 @@
       "description": "五层 3D MMO 探索工程：three.js 45° 俯视 + Node 权威服务端，JSON 驱动任务 / 技能 / 怪物内容，含背包、装备、境界与奖励，SSE + POST 多玩家同步与玩家存档，附 GLB 角色模型与程序化地表贴图。",
       "author": "QuickGameStudio",
       "license": "MIT",
+      "preview": "previews/xiuxian-world.png",
       "source": {
         "type": "zip",
         "url": "templates/xiuxian-world.zip",
@@ -183,6 +189,7 @@
       "description": "五层 3D 卡通渲染展示工程：three.js 自定义卡通 Shader（赛璐璐三阶明暗、反壳描边、硬边高光、边缘光、卡通天空、分层海水），45° 俯视小岛收集五角星 60 秒计分。",
       "author": "QuickGameStudio",
       "license": "MIT",
+      "preview": "previews/toon-diorama.png",
       "source": {
         "type": "zip",
         "url": "templates/toon-diorama.zip",
@@ -207,6 +214,7 @@
       "description": "五层 3D 第三人称射击工程：three.js 卡通 Shader、能量弹武器、扫掠命中判定、键鼠指针锁与触屏双摇杆辅助瞄准，SSE + POST 多房间服务端与 WebAudio 程序化音效。",
       "author": "QuickGameStudio",
       "license": "MIT",
+      "preview": "previews/toon-tps.png",
       "source": {
         "type": "zip",
         "url": "templates/toon-tps.zip",
@@ -231,6 +239,7 @@
       "description": "五层 2D 像素工程：Canvas2D 低分辨率虚拟画布 + 最近邻整数倍放大，16×16 CC0 像素素材（附 docs/ASSETS.md 来源清单）；本地 1 真人 + 3 机器人或在线共享世界，四选一灵根术法、通用普攻 / 位移 / 奥义、灵草回血充能，含桌面像素准星与距离辅助线。",
       "author": "QuickGameStudio",
       "license": "MIT",
+      "preview": "previews/pixel-meadow.png",
       "source": {
         "type": "zip",
         "url": "templates/pixel-meadow.zip",
@@ -254,6 +263,7 @@
       "description": "五层 3D 卡通 Shader 修仙大乱斗工程：three.js 斜俯视古剑台、两圈迷宫回廊墙与径向障壁、楼阁 / 剑塔 / 祭坛等建筑及岩石 / 残柱 / 断剑堆障碍；长按蓄势一剑斩、可破坏古剑匣与武器道具、护盾格挡，4 个 AI 剑修混战。",
       "author": "QuickGameStudio",
       "license": "MIT",
+      "preview": "previews/yijian-brawl.png",
       "source": {
         "type": "zip",
         "url": "templates/yijian-brawl.zip",
@@ -278,6 +288,7 @@
       "description": "五层 3D 科技修炼 MMO 工程：three.js 45° 俯视 + Node 权威服务端，功法三槽变体与灵械模块、核心解锁、灵机采集 / 境界突破、公共事件与首领、SSE + POST 多玩家同步与玩家存档，附 GLB 实体模型（缺失自动回退程序化几何）。",
       "author": "QuickGameStudio",
       "license": "MIT",
+      "preview": "previews/lingxie-era.png",
       "source": {
         "type": "zip",
         "url": "templates/lingxie-era.zip",
@@ -303,6 +314,7 @@
       "description": "五层 2D Canvas2D 棋类工程：7/9/11/13 棋盘 Hex 连接棋、Swap 规则、三档 AI、本地双人与在线房间（观战 / 断线重连 / 换色重开）；支持 PinPlay 第三方接入（web_embed 票据兑换 / 会话 / HMAC 生命周期回调与 iframe 观战）。",
       "author": "QuickGameStudio",
       "license": "MIT",
+      "preview": "previews/hex-connect.png",
       "source": {
         "type": "zip",
         "url": "templates/hex-connect.zip",
@@ -328,6 +340,7 @@
       "description": "五层 3D 修仙 TPS PvP 工程：three.js 卡通 Shader + GLB 资产 + WebAudio 程序化音效；三种剑气武器、三种防御法器、五行灵器（庚金剑阵 / 青木缚 / 玄水寒潮 / 离火符 / 戊土落石，含被动与生克互动）、自由混战与 4v4 四象对阵两套地图，最多 8 真人多房间服务端与触屏双摇杆。",
       "author": "QuickGameStudio",
       "license": "MIT",
+      "preview": "previews/yujian-arena.png",
       "source": {
         "type": "zip",
         "url": "templates/yujian-arena.zip",

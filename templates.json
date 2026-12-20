@@ -5,7 +5,7 @@
     {
       "id": "xiuxian-story",
       "name": "问心 · 剧情短篇（2D）",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "engine": "2d",
       "category": "剧情",
       "tags": [
@@ -22,14 +22,14 @@
       "source": {
         "type": "zip",
         "url": "templates/xiuxian-story.zip",
-        "sha256": "8fa5d8c40410e11f86218fc0b189b981aa1fc52df961ba2e62051af95cbc8857",
-        "size": 800792
+        "sha256": "8c8ec255b419cf0a52216a16ea4c12d679616fa206ecc43c42f3083059226783",
+        "size": 800866
       }
     },
     {
       "id": "tower-defense",
       "name": "守卫防线 · 塔防（3D）",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "engine": "3d",
       "category": "塔防",
       "tags": [
@@ -44,14 +44,14 @@
       "source": {
         "type": "zip",
         "url": "templates/tower-defense.zip",
-        "sha256": "b455cd16e71f527d285e07b9e217bd7f704190412e5215657c35f9b61768b3fa",
-        "size": 56348
+        "sha256": "c81094ad4eaf72f86c14c3f004b83a8e865beda96973820f0eb32e621658fdff",
+        "size": 56539
       }
     },
     {
       "id": "xiuxian-path",
       "name": "修仙路 · 冒险（2D）",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "engine": "2d",
       "category": "冒险",
       "tags": [
@@ -67,8 +67,272 @@
       "source": {
         "type": "zip",
         "url": "templates/xiuxian-path.zip",
-        "sha256": "9aa88948e014c317c5abb20f5a008100ff806d5cf63027b364388689068e2687",
-        "size": 74901
+        "sha256": "96360d005695b3df5d0be72d36bd952f213a4450771c18067fefdfa0a4629618",
+        "size": 75045
+      }
+    },
+    {
+      "id": "island-tycoon",
+      "name": "岛屿工坊 · 经营（3D）",
+      "version": "1.0.0",
+      "engine": "3d",
+      "category": "经营",
+      "tags": [
+        "经营",
+        "3D",
+        "沙盒",
+        "模拟",
+        "建造"
+      ],
+      "summary": "竖屏 3D 沙盒经营：12×12 泥土小岛，点评级 → 游客 → 收入，含居民租金 / 星级解锁 / 里程碑 / 存档。",
+      "description": "五层 3D 经营工程（three.js 固定 45° 斜俯视）：12×12 可建小岛、建筑升级与租金、游客与收入循环、星级解锁、里程碑与服务端存档，附 Blender 建模脚本。",
+      "author": "QuickGameStudio",
+      "license": "MIT",
+      "source": {
+        "type": "zip",
+        "url": "templates/island-tycoon.zip",
+        "sha256": "217eea32f2991490f2464a42a82b7d96dbd1de4eaecd68d02447650ae729c83e",
+        "size": 933068
+      }
+    },
+    {
+      "id": "mars-colony",
+      "name": "火星开发模拟器 · 经营（3D）",
+      "version": "1.0.0",
+      "engine": "3d",
+      "category": "经营",
+      "tags": [
+        "经营",
+        "3D",
+        "沙盒",
+        "模拟",
+        "火星"
+      ],
+      "summary": "竖屏 3D 沙盒经营：同一套经营框架换到火星红沙，设施为居住舱 / 补给站 / 精炼厂 / 温室。",
+      "description": "五层 3D 经营工程（three.js 固定 45° 斜俯视）：火星殖民地经营框架，含居住舱 / 补给站 / 精炼厂 / 温室、游客与收入循环、服务端存档，附 Blender 建模脚本。",
+      "author": "QuickGameStudio",
+      "license": "MIT",
+      "source": {
+        "type": "zip",
+        "url": "templates/mars-colony.zip",
+        "sha256": "9142909f430a68145507a9ab1fccd410fb555aba70d4f86bec5185f8e13e48be",
+        "size": 1100126
+      }
+    },
+    {
+      "id": "xiuxian-dungeon",
+      "name": "仙途副本 · 动作（3D）",
+      "version": "1.0.0",
+      "engine": "3d",
+      "category": "动作",
+      "tags": [
+        "动作",
+        "3D",
+        "Boss",
+        "修仙"
+      ],
+      "summary": "竖屏 3D 动作：45° 固定视角打 Boss，自动普攻 + 三个主动技能，走位躲冲撞（联机待接）。",
+      "description": "五层 3D 动作工程（three.js + 固定步长内核）：45° 视角 Boss 战，自动普攻、三个主动技能、闪避走位与 AI 冲撞，含调参 JSON 与 Blender 模型脚本。",
+      "author": "QuickGameStudio",
+      "license": "MIT",
+      "source": {
+        "type": "zip",
+        "url": "templates/xiuxian-dungeon.zip",
+        "sha256": "1eb0ea2954fd1a334e1e03fb39b077b6c7bb8e9fe63c7eb688c769f2ae6f43cb",
+        "size": 819132
+      }
+    },
+    {
+      "id": "xiuxian-world",
+      "name": "问道九州 · MMO（3D）",
+      "version": "1.0.0",
+      "engine": "3d",
+      "category": "MMO",
+      "tags": [
+        "MMO",
+        "3D",
+        "修仙",
+        "联机",
+        "探索"
+      ],
+      "summary": "横屏 3D 固定 45° 俯视 · 修仙题材小服级 MMO 探索原型：JSON 数据驱动任务链 / 背包装备 / 技能与妖物 AI / SSE+POST 联机 / 玩家存档。",
+      "description": "五层 3D MMO 探索工程：three.js 45° 俯视 + Node 权威服务端，JSON 驱动任务 / 技能 / 怪物内容，含背包、装备、境界与奖励，SSE + POST 多玩家同步与玩家存档，附 GLB 角色模型与程序化地表贴图。",
+      "author": "QuickGameStudio",
+      "license": "MIT",
+      "source": {
+        "type": "zip",
+        "url": "templates/xiuxian-world.zip",
+        "sha256": "9dfcb5018bb993323ea80784c2a46e69d907d76baefbf4fb7634fd9b1230eca0",
+        "size": 23680940
+      }
+    },
+    {
+      "id": "toon-diorama",
+      "name": "卡通沙盘 · 视觉（3D）",
+      "version": "1.0.0",
+      "engine": "3d",
+      "category": "视觉",
+      "tags": [
+        "视觉",
+        "3D",
+        "卡通渲染",
+        "Shader",
+        "休闲"
+      ],
+      "summary": "卡通 Shader 美术展示 3D 原型：45° 固定俯视小岛收集五角星，赛璐璐三阶明暗 / 反壳描边 / 硬边高光 / 边缘光 / 卡通天空与分层海水，60 秒计分。",
+      "description": "五层 3D 卡通渲染展示工程：three.js 自定义卡通 Shader（赛璐璐三阶明暗、反壳描边、硬边高光、边缘光、卡通天空、分层海水），45° 俯视小岛收集五角星 60 秒计分。",
+      "author": "QuickGameStudio",
+      "license": "MIT",
+      "source": {
+        "type": "zip",
+        "url": "templates/toon-diorama.zip",
+        "sha256": "412d9535e89fc4eff10a5d8ea7b01f1edc2b8796fb5583db8fc7749ece9ce1c4",
+        "size": 43111
+      }
+    },
+    {
+      "id": "toon-tps",
+      "name": "超能弹战 · 射击（3D）",
+      "version": "1.0.0",
+      "engine": "3d",
+      "category": "射击",
+      "tags": [
+        "射击",
+        "3D",
+        "TPS",
+        "PvP",
+        "联机"
+      ],
+      "summary": "卡通第三人称射击（TPS）能量弹 PvP 原型：圆形浮空能量竞技场，最多 8 真人分房间混战，10 击败 / 150 秒决胜；键鼠指针锁 + 触屏双摇杆（含辅助瞄准）。",
+      "description": "五层 3D 第三人称射击工程：three.js 卡通 Shader、能量弹武器、扫掠命中判定、键鼠指针锁与触屏双摇杆辅助瞄准，SSE + POST 多房间服务端与 WebAudio 程序化音效。",
+      "author": "QuickGameStudio",
+      "license": "MIT",
+      "source": {
+        "type": "zip",
+        "url": "templates/toon-tps.zip",
+        "sha256": "85d067308e15cbbeb3ec4b09a75b4296c19aad79603ea863cf62dc13069e4197",
+        "size": 187720
+      }
+    },
+    {
+      "id": "pixel-meadow",
+      "name": "像素原野 · 动作（2D）",
+      "version": "1.0.0",
+      "engine": "2d",
+      "category": "动作",
+      "tags": [
+        "动作",
+        "2D",
+        "像素",
+        "乱斗",
+        "联机"
+      ],
+      "summary": "像素偏向 2D 多人术法大乱斗：短边 180 虚拟画布 + 最近邻整数倍放大，16×16 CC0 像素素材；4~6 人自由乱斗，四选一灵根术法 + 通用灵矢 / 位移 / 奥义，拾取灵草回血充能。",
+      "description": "五层 2D 像素工程：Canvas2D 低分辨率虚拟画布 + 最近邻整数倍放大，16×16 CC0 像素素材（附 docs/ASSETS.md 来源清单）；本地 1 真人 + 3 机器人或在线共享世界，四选一灵根术法、通用普攻 / 位移 / 奥义、灵草回血充能，含桌面像素准星与距离辅助线。",
+      "author": "QuickGameStudio",
+      "license": "MIT",
+      "source": {
+        "type": "zip",
+        "url": "templates/pixel-meadow.zip",
+        "sha256": "0898939dc61dddb4754ff57535160dabd68e384cd9ad84f6323ad640fe1aeaf8",
+        "size": 113202
+      }
+    },
+    {
+      "id": "yijian-brawl",
+      "name": "一剑独尊大乱斗 · 动作（3D）",
+      "version": "1.0.0",
+      "engine": "3d",
+      "category": "动作",
+      "tags": [
+        "动作",
+        "3D",
+        "乱斗",
+        "修仙"
+      ],
+      "summary": "卡通 Shader 3D 修仙大乱斗原型（巨型浮空剑冢秘境）：半径 94.5 古剑台、迷宫回廊墙与建筑地形障碍，长按蓄势一剑斩，击碎古剑匣拾取武器道具，1 真人 + 4 AI 剑修 90 秒混战。",
+      "description": "五层 3D 卡通 Shader 修仙大乱斗工程：three.js 斜俯视古剑台、两圈迷宫回廊墙与径向障壁、楼阁 / 剑塔 / 祭坛等建筑及岩石 / 残柱 / 断剑堆障碍；长按蓄势一剑斩、可破坏古剑匣与武器道具、护盾格挡，4 个 AI 剑修混战。",
+      "author": "QuickGameStudio",
+      "license": "MIT",
+      "source": {
+        "type": "zip",
+        "url": "templates/yijian-brawl.zip",
+        "sha256": "bd52dc63a2dc06709257aa12971b80d6957963bd8bf50a8bf42a6420ca2df67b",
+        "size": 74193
+      }
+    },
+    {
+      "id": "lingxie-era",
+      "name": "灵械纪元 · MMO（3D）",
+      "version": "1.0.0",
+      "engine": "3d",
+      "category": "MMO",
+      "tags": [
+        "MMO",
+        "3D",
+        "修仙",
+        "联机",
+        "首领"
+      ],
+      "summary": "横屏 3D 固定 45° 俯视 · 异世界科技修炼 MMO：灵械模块改造功法（御剑 / 雷法 / 回春三槽变体）、灵械核心解锁、灵机采集与境界突破、灵脉潮汐公共事件与陨星傀首领。",
+      "description": "五层 3D 科技修炼 MMO 工程：three.js 45° 俯视 + Node 权威服务端，功法三槽变体与灵械模块、核心解锁、灵机采集 / 境界突破、公共事件与首领、SSE + POST 多玩家同步与玩家存档，附 GLB 实体模型（缺失自动回退程序化几何）。",
+      "author": "QuickGameStudio",
+      "license": "MIT",
+      "source": {
+        "type": "zip",
+        "url": "templates/lingxie-era.zip",
+        "sha256": "531ffe3cd2ea3652882d17b650463a4650dee16f8c468e43283f3639fb8e2a4d",
+        "size": 196447
+      }
+    },
+    {
+      "id": "hex-connect",
+      "name": "Hex 连阵 · 棋类（2D）",
+      "version": "1.0.0",
+      "engine": "2d",
+      "category": "棋类",
+      "tags": [
+        "棋类",
+        "2D",
+        "Hex",
+        "AI",
+        "联机",
+        "PinPlay"
+      ],
+      "summary": "经典 Hex 连接棋：7/9/11/13 棋盘、Swap 交换规则、三档 AI、在线房间对战（观战 / 断线重连 / 换色重开）与本地双人；支持 PinPlay 第三方 web_embed 接入。",
+      "description": "五层 2D Canvas2D 棋类工程：7/9/11/13 棋盘 Hex 连接棋、Swap 规则、三档 AI、本地双人与在线房间（观战 / 断线重连 / 换色重开）；支持 PinPlay 第三方接入（web_embed 票据兑换 / 会话 / HMAC 生命周期回调与 iframe 观战）。",
+      "author": "QuickGameStudio",
+      "license": "MIT",
+      "source": {
+        "type": "zip",
+        "url": "templates/hex-connect.zip",
+        "sha256": "cd16d69041f341d93f2bbfd540fb5dfbb2e90015d66ae7982089965b23331731",
+        "size": 83934
+      }
+    },
+    {
+      "id": "yujian-arena",
+      "name": "御剑凌霄 · 射击（3D）",
+      "version": "1.0.0",
+      "engine": "3d",
+      "category": "射击",
+      "tags": [
+        "射击",
+        "3D",
+        "TPS",
+        "PvP",
+        "联机",
+        "修仙"
+      ],
+      "summary": "横屏修仙题材卡通第三人称射击（TPS）PvP：浮空青玉仙台，三种可选剑气武器与三种防御法器，五行灵器（主动 + 被动 + 生克互动），自由混战与 4v4 双模式。",
+      "description": "五层 3D 修仙 TPS PvP 工程：three.js 卡通 Shader + GLB 资产 + WebAudio 程序化音效；三种剑气武器、三种防御法器、五行灵器（庚金剑阵 / 青木缚 / 玄水寒潮 / 离火符 / 戊土落石，含被动与生克互动）、自由混战与 4v4 四象对阵两套地图，最多 8 真人多房间服务端与触屏双摇杆。",
+      "author": "QuickGameStudio",
+      "license": "MIT",
+      "source": {
+        "type": "zip",
+        "url": "templates/yujian-arena.zip",
+        "sha256": "63d02fc88e6f0f6861d5e360e3fe37803b3a5dda8a9ce2496d2c094ee8f56cda",
+        "size": 25071932
       }
     }
   ]
